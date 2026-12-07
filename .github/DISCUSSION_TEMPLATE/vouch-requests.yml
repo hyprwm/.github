@@ -24,10 +24,12 @@ body:
       label: What I want to contribute right now
       description: |
         A bug, feature, etc. Why do you need to be vouched for?
-        Please make the PR and link it here, and re-make it (you can simply copy-paste the PR body from the same branch) after you get your vouch (prefer this if you can). Alternatively, you can link your branch here.
+        Open a PR first, let it get closed, and link it here. After you get your vouch, you can re-make the same PR (you can simply copy the PR text body). Alternatively, you can link your branch while you wait for your vouch.
+        If you choose to link a branch, please include a full AI disclosure (https://github.com/hyprwm/.github/blob/main/policies/AI_USAGE.md#disclose-it) here.
       placeholder: |
         I want to fix...
         PR/Branch Link: ...
+        AI Disclosure (if linking branch): ...
     validations:
       required: true
   - type: textarea
