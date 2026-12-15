@@ -6,6 +6,10 @@ Dv2Corn:
   banned_by: wabarTM
   reason: 2/3 plus comment deletion
   timestamp: '2026-11-04T06:33:03.625427+00:00'
+Lev-Kavelin:
+  banned_by: __system__
+  reason: 'Auto-ban: reached 3 strikes'
+  timestamp: '2026-12-15T00:59:27.379218+00:00'
 g4lb:
   banned_by: wabarTM
   reason: 3/3, and also the message deletion
