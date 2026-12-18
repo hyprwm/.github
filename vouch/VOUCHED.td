@@ -101,7 +101,6 @@ github:cnt0
 github:hitori-chan
 github:east-shine
 github:codesad
-github:zhouwg
 github:hyperair
 github:rgalhos
 github:riccardo1512
@@ -143,3 +142,4 @@ github:acarl005
 
 -github:DmitriiPetukhov
 -github:rambouhh
+-github:zhouwg
