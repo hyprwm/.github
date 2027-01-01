@@ -141,6 +141,7 @@ github:bbedward
 github:pigxity
 github:TS2Kk
 github:ignacypekala
+github:Nagon-SV
 
 # Denounced
 
